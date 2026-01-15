@@ -27,13 +27,9 @@ yarn-debug.log*
 yarn-error.log*
 
 # =========================
-# Uploads (images, files)
+# Uploads (user uploaded files only)
 # =========================
 uploads/
-*.jpg
-*.jpeg
-*.png
-*.gif
 
 # =========================
 # OS Files
