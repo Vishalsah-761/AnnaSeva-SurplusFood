@@ -42,37 +42,37 @@ This project was developed during a **college hackathon** with a strong focus on
 
 ## 📷 Application Screenshots
 
-### 🏠 Home Page / Landing Interface
+###   Add Recipe
 ![Home Page](screenshots/Screenshot%202026-01-15%20232747.png)
 
 ---
 
-### 🔐 Authentication / User Flow
+### Contact Us page
 ![Authentication](screenshots/Screenshot%202026-01-15%20232804.png)
 
 ---
 
-### ➕ Add Surplus Food Listing
+### ➕ Add Upcoming Events
 ![Add Food](screenshots/Screenshot%202026-01-15%20232819.png)
 
 ---
 
-### 📋 Food Listings Dashboard
+### 📋 Events Listings Dashboard
 ![Dashboard](screenshots/Screenshot%202026-01-15%20232856.png)
 
 ---
 
-### 🤖 AI Food Safety & Guidance
+### 🤖  Guidance
 ![AI Guidance](screenshots/Screenshot%202026-01-15%20232911.png)
 
 ---
 
-### 📊 Analytics & Reports
+### 📊 Home Page
 ![Analytics](screenshots/Screenshot%202026-01-15%20233000.png)
 
 ---
 
-### 🔔 Notifications / System Interaction
+### 🔔 Notifications / Chatbot Helpdesk
 ![Notifications](screenshots/Screenshot%202026-01-16%20024002.png)
 
 > 📌 **Note:**  
