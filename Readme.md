@@ -94,37 +94,38 @@ This project was developed during a **college hackathon** with a strong focus on
 ## 📷 Application Screenshots
 
 ### 🏠 Home Page / Landing Interface
-![Home Page](Screenshot%202026-01-15%20232747.png)
+![Home Page](screenshots/Screenshot 2026-01-15 232747.png)
 
 ---
 
 ### 🔐 Authentication / User Flow
-![Authentication](Screenshot%202026-01-15%20232804.png)
+![Authentication](screenshots/Screenshot 2026-01-15 232804.png)
 
 ---
 
 ### ➕ Add Surplus Food Listing
-![Add Food](Screenshot%202026-01-15%20232819.png)
+![Add Food](screenshots/Screenshot 2026-01-15 232819.png)
 
 ---
 
 ### 📋 Food Listings Dashboard
-![Dashboard](Screenshot%202026-01-15%20232856.png)
+![Dashboard](screenshots/Screenshot 2026-01-15 232856.png)
 
 ---
 
 ### 🤖 AI Food Safety & Guidance
-![AI Guidance](Screenshot%202026-01-15%20232911.png)
+![AI Guidance](screenshots/Screenshot 2026-01-15 232911.png)
 
 ---
 
 ### 📊 Analytics & Reports
-![Analytics](Screenshot%202026-01-15%20233000.png)
+![Analytics](screenshots/Screenshot 2026-01-15 233000.png)
 
 ---
 
 ### 🔔 Notifications / System Interaction
-![Notifications](Screenshot%202026-01-16%20024002.png)
+![Notifications](screenshots/Screenshot 2026-01-16 024002.png)
+
 
 > 📌 **Note:**  
 > Screenshots are added exactly as stored in the repository.  
